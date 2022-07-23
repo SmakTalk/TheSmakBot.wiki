@@ -18,6 +18,7 @@
 * `$drawing start`
   * `$drawing start <timer_minutes>`
 * `$drawing stop`
+* `$drawing cancel`
 * `$drawing redraw`
 * `$drawing reset`
 * `$enter`
