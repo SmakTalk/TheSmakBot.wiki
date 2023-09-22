@@ -15,8 +15,8 @@
 * `$channel [leave/part/remove] <channel_name>`
 
 ### Random Drawing:
-* `$drawing start` - Starts untimed random drawing (use `$drawing stop` to pick a winner)
-  * `$drawing start <timer_minutes>`
+* `$drawing start` - Starts untimed random drawing (use `$drawing stop` to pick a unique winner)
+  * `$drawing start <timer_minutes>` - Starts a random drawing that picks a unique winner after `<timer_minutes>` minutes
 * `$drawing stop`
 * `$drawing cancel`
 * `$drawing redraw`
