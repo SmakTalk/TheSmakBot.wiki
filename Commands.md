@@ -21,5 +21,6 @@
 * `$drawing cancel` - Cancels current drawing without picking a winner
 * `$drawing redraw` - Picks a new winner from the list of entries
 * `$drawing reset` - Clears lists of previous winners and current entries
+* `$drawing winners` - Displays list of previous winners
 * `$enter` - Enters yourself in the current drawing
   * `$enter <username>` - Enters another user in the current drawing
