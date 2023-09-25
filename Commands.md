@@ -13,6 +13,7 @@
 * `$channel [add/join] <channel_name>`
 * `$channel list`
 * `$channel [leave/part/remove] <channel_name>`
+  * `$channel [leave/part/remove] all`
 
 ### Random Drawing:
 * `$drawing start` - Starts untimed random drawing (use `$drawing stop` to pick a winner)
